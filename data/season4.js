@@ -131,7 +131,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Panama Papers leak (Mossack Fonseca)",
+          "name": "Panama Papers leak",
           "date": "2016-04-03",
           "relation": "before",
           "description": "About 11.5 million internal files from the offshore law firm Mossack Fonseca exposed how wealthy people hid money in shell companies. Freddy's firm plays a similar part in the show: a law firm whose inbox holds the money secrets of a wealthy hidden group.",
@@ -216,7 +216,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Mirai botnet hijacks cameras to knock out Dyn",
+          "name": "Mirai botnet takes down Dyn",
           "date": "2016-10-21",
           "relation": "before",
           "description": "Malware called Mirai logged into huge numbers of cameras and video recorders using a short list of factory-default passwords, then used them to flood the internet company Dyn and take down big sites. The weakness behind the Grand Central scene, insecure networked cameras, had already been proven at massive scale.",
@@ -357,7 +357,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "difficulty": "advanced",
       "summary": "During an argument over who handles what in the bank plan, Darlene says Elliot was supposed to get the SS7 license, a nod to the old system phone carriers use to talk to each other.",
-      "story": "While Elliot and Darlene plan their raid on Cyprus National Bank, Darlene complains that Elliot was supposed to get the 'SS7 license'. The line is only a passing mention, but it points to a real way attackers intercept text messages and locate phones, which matters because the bank relies on text-message codes.",
+      "story": "While Elliot and Darlene plan their raid on Cyprus National Bank, Darlene complains that Elliot was supposed to get the 'SS7 license'. The line is only a passing mention, but it points to a real way attackers intercept text messages and locate phones, which matters because many real banks have relied on text-message codes to confirm logins and payments.",
       "howItWorks": "SS7 is the behind-the-scenes messaging system phone companies around the world use to route calls and texts and to let your phone roam abroad. It was designed decades ago, when only a handful of trusted phone companies were connected, so it largely believes whatever it's told. Anyone who gets access, for example by posing as a small carrier, can sometimes ask the network to forward someone's texts or reveal where their phone is. Picture the postal service rerouting your mail just because someone filled out a change-of-address form in your name. This is why text-message codes are among the weakest kinds of two-factor login.",
       "onScreen": [
         "Darlene's line that Elliot was supposed to get the SS7 license",
@@ -386,7 +386,7 @@ window.MR_ROBOT_DATA.push({
           "name": "Thieves drain German bank accounts via SS7",
           "date": "2017-05-03",
           "relation": "before",
-          "description": "In May 2017 German media reported that criminals had phished bank customers' passwords earlier that year, then abused SS7 to redirect the one-time text codes to themselves and empty the accounts. It was one of the first publicly confirmed criminal uses of SS7 against banking 2FA, the same weakness the show hints at.",
+          "description": "In May 2017 German media reported that criminals had used malware to steal bank customers' login details earlier that year, then abused SS7 to redirect the one-time text codes to themselves and empty the accounts. It was one of the first publicly confirmed criminal uses of SS7 against banking 2FA, the same weakness the show hints at.",
           "sources": [
             {
               "title": "Graham Cluley: Bank robbers exploited SS7 weaknesses to drain 2SV-protected accounts",
@@ -449,7 +449,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "RSA SecurID token breach",
+          "name": "RSA SecurID breach",
           "date": "2011-03",
           "relation": "before",
           "description": "In March 2011 hackers broke into RSA, maker of the most popular hardware login tokens, after an employee opened a booby-trapped email. Stolen token data was later linked to an attack on defense contractor Lockheed Martin, and RSA offered to replace customers' tokens. Even 'something you have' can fail once attackers go after the people and systems around it.",
@@ -464,7 +464,7 @@ window.MR_ROBOT_DATA.push({
           "name": "MGM Resorts help-desk social engineering",
           "date": "2023-09",
           "relation": "after",
-          "description": "Almost four years after this episode, the group Scattered Spider reportedly found an MGM employee on LinkedIn, phoned the IT help desk pretending to be them, and got access reset. The attack disrupted MGM's casinos and hotels. It shows the same lesson as Elliot and Olivia: strong logins can be bypassed through trusting people.",
+          "description": "Almost four years after this episode, the group Scattered Spider reportedly talked its way into MGM's network with a roughly 10-minute phone call. The attack disrupted MGM's casinos and hotels. It shows the same lesson as Elliot and Olivia: strong logins can be bypassed through trusting people.",
           "sources": [
             {
               "title": "NBC News: Scattered Spider hackers behind MGM attack",
@@ -552,7 +552,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Colonial Pipeline breached through one VPN password",
+          "name": "Colonial Pipeline ransomware attack",
           "date": "2021-05-07",
           "relation": "after",
           "description": "Ransomware attackers got into Colonial Pipeline using a single compromised VPN password on an old account that had no multi-factor protection, causing fuel shortages across the US East Coast. Stealing a saved VPN login was exactly Elliot's goal, but Olivia's token still stood in his way. Colonial's account had no such second factor.",
@@ -589,7 +589,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "difficulty": "intermediate",
       "summary": "The Dark Army listens in on Elliot's apartment from a white van, while the heroes make basic privacy mistakes of their own.",
-      "story": "On Christmas Eve, a Dark Army agent eavesdrops on Elliot and Tyrell from a white van parked outside Elliot's apartment, recording the audio on a laptop. Tyrell knocks the agent out and the two take the van. Meanwhile, Darlene vents the bank plan into a voicemail, and Dom chats in an IRC group through a client with no built-in encryption, both risky moves.",
+      "story": "On Christmas Eve, a Dark Army agent eavesdrops on Elliot and Tyrell from a white van parked outside Elliot's apartment, recording the audio on a laptop. Tyrell knocks the agent out and the two take the van. Meanwhile, Darlene vents the bank plan into a voicemail, and Dom chats in an IRC group over a protocol with no built-in encryption, both risky moves.",
       "howItWorks": "A radio bug is a tiny microphone that broadcasts what it hears, like a baby monitor someone else is listening to. A software-defined radio (SDR) is a cheap USB radio receiver that a computer can tune to many frequencies, so a van nearby can pick up a signal and record it. Spies can even listen without a bug, for example by bouncing a laser off a window that vibrates with sound. The other half of this episode is about leaks people create themselves: voicemails are stored by phone carriers, and chat systems like IRC often aren't encrypted, so a lock icon doesn't always mean what you think.",
       "onScreen": [
         "White surveillance van parked outside",
@@ -628,8 +628,8 @@ window.MR_ROBOT_DATA.push({
               "url": "https://cyber.bgu.ac.il/spies-can-eavesdrop-by-watching-a-light-bulbs-vibrations/"
             },
             {
-              "title": "Sophos: Eavesdroppers can use light bulbs to listen in from afar",
-              "url": "https://news.sophos.com/en-us/2020/06/16/eavesdroppers-can-use-light-bulbs-to-listen-in-from-afar/"
+              "title": "Sophos: Eavesdroppers can use light bulbs to listen in from afar (archived)",
+              "url": "https://web.archive.org/web/20250228120849/https://news.sophos.com/en-us/2020/06/16/eavesdroppers-can-use-light-bulbs-to-listen-in-from-afar/"
             }
           ]
         }
@@ -698,7 +698,7 @@ window.MR_ROBOT_DATA.push({
           "name": "Galaxy S10 fingerprint sensor fooled by a 3D print",
           "date": "2019-04",
           "relation": "before",
-          "description": "A Reddit user photographed his fingerprint from a wine glass, 3D-printed a copy and unlocked his Samsung Galaxy S10. The panel reviewing this episode mentioned this case, about seven months before the show's fake-fingerprint trick.",
+          "description": "An Imgur user going by darkshark photographed his fingerprint from a wine glass, 3D-printed a copy and unlocked his Samsung Galaxy S10. The panel reviewing this episode mentioned this case, about seven months before the show's fake-fingerprint trick.",
           "sources": [
             {
               "title": "SamMobile: Galaxy S10's ultrasonic fingerprint sensor fooled by 3D printed fingerprint",
@@ -779,10 +779,10 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Twitter hack via phone spear-phishing",
+          "name": "2020 Twitter hack",
           "date": "2020-07-15",
           "relation": "after",
-          "description": "Eight months after this episode, attackers phoned Twitter employees, posed as internal IT and got logins to admin tools. They then hijacked accounts like Barack Obama's and Elon Musk's for a bitcoin scam. It was a large-scale, real version of getting a target to log in over the phone.",
+          "description": "Eight months after this episode, attackers phoned Twitter employees, posed as Twitter staff and got logins to admin tools. They then hijacked accounts like Barack Obama's and Elon Musk's for a bitcoin scam. It was a large-scale, real version of getting a target to log in over the phone.",
           "sources": [
             {
               "title": "Wikipedia: 2020 Twitter account hijacking",
@@ -853,7 +853,7 @@ window.MR_ROBOT_DATA.push({
           "name": "Jack Dorsey's Twitter account hijacked via SIM swap",
           "date": "2019-08-30",
           "relation": "before",
-          "description": "About ten weeks before this episode, attackers took over Twitter CEO Jack Dorsey's phone number and used it to post offensive tweets from his account. It brought SIM swapping into the mainstream right as the show was airing.",
+          "description": "About ten weeks before this episode, attackers took over Twitter CEO Jack Dorsey's phone number and used it to post offensive tweets from his account. It brought SIM swapping into the mainstream shortly before the final season began.",
           "sources": [
             {
               "title": "TechCrunch: A hacker has compromised Jack Dorsey's Twitter account",
@@ -893,7 +893,7 @@ window.MR_ROBOT_DATA.push({
         "Crypto/Blockchain"
       ],
       "difficulty": "beginner",
-      "summary": "In a hack-free episode centered on Vera, the panel used the break to explain the stakes of the Cyprus National Bank plan: hit the Deus Group where its money lives.",
+      "summary": "In a hack-free episode centered on Vera, the reason for the Cyprus National Bank plan comes into focus: hit the Deus Group where its money lives.",
       "story": "Fernando Vera holds Elliot and Krista captive and tries to recruit Elliot, forcing long-buried memories of childhood abuse to the surface. There is no real hacking in the episode; at one point Elliot shows his laptop, which one panelist guessed held documents about the money he planned to take from Whiterose's backers. Krista eventually stabs Vera.",
       "howItWorks": "Offshore banks in places with strict secrecy can let wealthy clients hide who really owns money, often through layers of 'shell companies' that exist only on paper. That secrecy is what makes such banks attractive to people avoiding taxes or sanctions, and it's why the show's Deus Group parks money at Cyprus National Bank. A hacker who gets inside one gets both the money trail and the leverage of exposure. Think of a locked filing cabinet that only works as long as nobody else can read the labels. Elliot's plan targets both the money and the secrecy.",
       "onScreen": [
@@ -901,7 +901,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 3,
-        "note": "The hackers reviewing the episode called it hack-free and spent the time on crypto payments and tracing. The idea of a hacktivist robbing an offshore bank to hurt the powerful had a real parallel in the news that same week."
+        "note": "The hackers reviewing the episode called it hack-free and talked about the kidnapping and therapy, plus the Cayman National Bank heist and how anonymous crypto payments are. The idea of a hacktivist robbing an offshore bank to hurt the powerful had a real parallel in the news that same week."
       },
       "glossary": [
         {
@@ -1098,6 +1098,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "TechCrunch: Signal says 1,900 users' phone numbers exposed by Twilio breach",
               "url": "https://techcrunch.com/2022/08/15/signal-phone-number-exposed-twilio/"
+            },
+            {
+              "title": "Twilio: Incident report, employee and customer account compromise",
+              "url": "https://www.twilio.com/en-us/blog/august-2022-social-engineering-attack"
             }
           ]
         }
@@ -1271,7 +1275,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 3,
-        "note": "Fake towers, weak SMS codes and hash matching are all real, and the panel compared the hash-matching step to an early step in Phineas Fisher's real hack of Cayman National Bank. They doubted a bank would let that much money move at once, said real transfers would need SWIFT, and called fast crypto laundering unrealistic."
+        "note": "Fake towers, weak SMS codes and hash matching are all real, and one panelist said an equivalent of the phone-number matching was one of the first things pulled from the data Phineas Fisher took from Cayman National Bank. They doubted a bank would let that much money move at once, said real transfers would need SWIFT, and called fast crypto laundering unrealistic."
       },
       "glossary": [
         {
@@ -1360,7 +1364,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Phineas Fisher's 'gave the money away' manifesto",
+          "name": "Phineas Fisher's Cayman National Bank hack goes public",
           "date": "2019-11",
           "relation": "concurrent",
           "description": "Weeks before this episode aired, Phineas Fisher's manifesto claimed the hacker had robbed a bank and given the money away, the same Robin Hood idea Darlene acts out here. The claim is the hacker's own; the bank said it found no financial loss.",
@@ -1516,8 +1520,8 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Stuxnet worm sabotages Iran's nuclear centrifuges",
-          "date": "2010-06",
+          "name": "Stuxnet discovered",
+          "date": "2010-06-17",
           "relation": "before",
           "description": "Stuxnet, the first widely known cyberweapon to cause physical damage, was discovered in June 2010 and is widely believed to have crossed into Iran's air-gapped Natanz facility on infected USB drives. The panel pointed out that Elliot's simple malware is nowhere near Stuxnet's sophistication, and that Stuxnet targeted uranium enrichment rather than a power plant.",
           "sources": [

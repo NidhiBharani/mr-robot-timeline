@@ -89,7 +89,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 2,
-        "note": "Reviewers were split. GeekWire noted that running Tor exit nodes is a real way agencies snoop on Tor traffic, but a Turkish security researcher pointed out that you can't read encrypted traffic, Tor has hundreds of exit nodes to choose from, and .onion sites never pass through exit nodes at all. Real takedowns of hidden services relied on server mistakes, browser exploits or traffic correlation, so the show squeezed a months-long investigation into one speech."
+        "note": "Reviewers were split. GeekWire noted that running Tor exit nodes is a real way agencies snoop on Tor traffic, but a Turkish security researcher pointed out that you can't read encrypted traffic and that, with hundreds of exit nodes, Elliot could hardly know which one Ron's traffic used. (Also, connections to .onion sites never pass through exit nodes at all.) Real takedowns of hidden services relied on server mistakes, browser exploits or traffic correlation, so the show squeezed a months-long investigation into one speech."
       },
       "glossary": [
         {
@@ -207,7 +207,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Sarah Palin Yahoo email hack",
+          "name": "Sarah Palin's Yahoo email hacked",
           "date": "2008-09-16",
           "relation": "before",
           "description": "A college student reset the vice-presidential candidate's Yahoo password by answering her security questions (birthday, ZIP code, where she met her spouse) using Wikipedia and Google. It's the textbook case of the 'public facts open private accounts' trick Elliot uses.",
@@ -243,7 +243,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Colonial Pipeline ransomware",
+          "name": "Colonial Pipeline ransomware attack",
           "date": "2021-05-07",
           "relation": "after",
           "description": "About six years after the pilot, attackers got into the largest US fuel pipeline using a single leaked password for an old VPN account that had no second login step. It's a real-world reminder that one password, however it leaks, can open huge doors.",
@@ -298,7 +298,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 4,
-        "note": "Disguising a deeper attack as a DDoS is a real tactic, and GeekWire praised the show for describing a rootkit correctly (malware that hides itself and its network connections from the operating system). A security researcher questioned why the rootkit only spread when servers restarted, which looks more like a dramatic device than a technical need."
+        "note": "Disguising a deeper attack as a DDoS is a real tactic. GeekWire did fault the show's explanation of a rootkit as too generic: a rootkit is really what lets malware hide itself and its network connections from the operating system. A security researcher questioned why the rootkit only spread when servers restarted, which looks more like a dramatic device than a technical need."
       },
       "glossary": [
         {
@@ -323,7 +323,7 @@ window.MR_ROBOT_DATA.push({
           "name": "Lizard Squad's Christmas DDoS on PlayStation and Xbox",
           "date": "2014-12-25",
           "relation": "before",
-          "description": "Six months before the premiere, a group called Lizard Squad flooded PlayStation Network and Xbox Live, knocking millions of gamers offline on Christmas Day. It was the most famous DDoS in the news when the show was written.",
+          "description": "Six months before the premiere, a group called Lizard Squad flooded PlayStation Network and Xbox Live, knocking millions of gamers offline on Christmas Day. It was one of the most famous DDoS attacks in the news in the months before the show aired.",
           "sources": [
             {
               "title": "Krebs on Security: Attack on Sony PlayStation and Microsoft Xbox networks",
@@ -340,7 +340,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Mirai DDoS on Dyn",
+          "name": "Mirai botnet takes down Dyn",
           "date": "2016-10-21",
           "relation": "after",
           "description": "About 16 months after the pilot, a botnet of hacked cameras and DVRs (Mirai) flooded the internet company Dyn and knocked Twitter, Netflix, GitHub and others offline for hours. Real life caught up with the show's 'giant flood takes down a giant' storyline.",
@@ -352,6 +352,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "Wikipedia: Mirai (malware)",
               "url": "https://en.wikipedia.org/wiki/Mirai_(malware)"
+            },
+            {
+              "title": "Krebs on Security: Hacked cameras, DVRs powered today's massive internet outage",
+              "url": "https://krebsonsecurity.com/2016/10/hacked-cameras-dvrs-powered-todays-massive-internet-outage/"
             }
           ]
         },
@@ -550,10 +554,10 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Triton malware at a Saudi petrochemical plant",
-          "date": "2017-08",
+          "name": "Triton malware disclosed",
+          "date": "2017-12-14",
           "relation": "after",
-          "description": "Two years after the show, investigators found malware built to disable a petrochemical plant's safety system, the last line of defense against explosions. Experts called it the first code deliberately designed to put lives at risk, eerily close to Mr. Robot's gas plant idea.",
+          "description": "About two and a half years after the episode, investigators revealed malware built to disable a petrochemical plant's safety system, the last line of defense against explosions. Experts called it the first code deliberately designed to put lives at risk, eerily close to Mr. Robot's gas plant idea.",
           "sources": [
             {
               "title": "MIT Technology Review: Triton, the world's most murderous malware",
@@ -743,7 +747,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Panama Papers",
+          "name": "Panama Papers leak",
           "date": "2016-04-03",
           "relation": "after",
           "description": "Less than a year after the episode, 11.5 million leaked files from a Panamanian law firm exposed how the rich and powerful hid money. It was a real-world 'leak that shakes the elite', the kind of event fsociety dreamed of.",
@@ -885,7 +889,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 5,
-        "note": "Very realistic. When the trojan in Allsafe's network surfaces, GeekWire points out that organizations take on average over 80 days to learn they've been breached, because modern malware is quiet and persistent."
+        "note": "Very realistic. While the trojan still sits undetected in Allsafe's network, GeekWire points out that organizations take on average over 80 days to learn they've been breached, because modern malware is quiet and persistent."
       },
       "glossary": [
         {
@@ -980,7 +984,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Tastic RFID Thief demo at Black Hat",
+          "name": "Tastic RFID Thief unveiled at Black Hat",
           "date": "2013-08-01",
           "relation": "before",
           "description": "Two years before the episode, researcher Francis Brown showed a long-range badge reader that could hide in a backpack and copy employee badges from about 3 feet away as you walked past them, almost exactly Mr. Robot's café bump.",
@@ -1067,7 +1071,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 4,
-        "note": "GeekWire called hiding a Raspberry Pi for remote access a 'great technical win', since real penetration testers plant small 'drop box' devices in buildings. The control unit sitting in a random closet in a bathroom was the far-fetched part."
+        "note": "GeekWire called hiding a Raspberry Pi for remote access a 'great technical win', since real-world hackers have long planted small hidden devices the same way. The control unit sitting in a random closet in a bathroom was the far-fetched part."
       },
       "glossary": [
         {
@@ -1140,8 +1144,8 @@ window.MR_ROBOT_DATA.push({
           "url": "https://www.geekwire.com/2015/mr-robot-rewind-analyzing-human-exploits-in-a-wild-episode-5/"
         },
         {
-          "title": "GeekWire: Mr. Robot Rewind, perfect techie atmosphere in episode 9",
-          "url": "https://www.geekwire.com/2015/mr-robot-rewind-perfect-techie-atmosphere-despite-no-hacks-in-episode-9/"
+          "title": "Network World: No building access card? No problem with new Def Con tools",
+          "url": "https://www.networkworld.com/article/941646/no-building-access-card-no-problem-if-you-have-new-def-con-tools.html"
         }
       ]
     },
@@ -1158,7 +1162,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "difficulty": "beginner",
       "summary": "Darlene scatters infected USB sticks outside a prison, and a guard plugs one in, but antivirus catches it.",
-      "story": "Fernando Vera's brother kidnaps Shayla to force Elliot to break Vera out of prison. Darlene builds malware and drops infected USB sticks near the prison, and a guard picks one up and plugs it into a prison computer. Antivirus blocks the off-the-shelf malware, so Elliot mocks her 'script kiddie' technique and has to find another way in.",
+      "story": "Fernando Vera has Shayla kidnapped to force Elliot to break him out of prison. Darlene builds malware and drops infected USB sticks near the prison, and a guard picks one up and plugs it into a prison computer. Antivirus blocks the off-the-shelf malware, so Elliot mocks her 'script kiddie' technique and has to find another way in.",
       "howItWorks": "A USB drop relies on curiosity: people find a lost drive and plug it in to see what's on it or who owns it. The drive can carry malware that runs when files are opened, or be specially built to pretend to be a keyboard and type commands by itself. It's the digital version of leaving a poisoned candy on the sidewalk. Antivirus often catches well-known malware, which is exactly what happened to Darlene's unmodified tool.",
       "onScreen": [
         "USB flash drives scattered near the prison",
@@ -1226,7 +1230,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "'Users Really Do Plug in USB Drives They Find' study",
+          "name": "USB drop study: 48% plug in found drives",
           "date": "2016-04",
           "relation": "after",
           "description": "Less than a year after the episode, researchers dropped 297 USB drives around a university campus and found that people plugged in and opened files on roughly half of them, the first within minutes. Science confirmed that Darlene's trick works.",
@@ -1234,6 +1238,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "Google Research: Users really do plug in USB drives they find",
               "url": "https://research.google/pubs/users-really-do-plug-in-usb-drives-they-find/"
+            },
+            {
+              "title": "University of Illinois: IT security, strange flash drives",
+              "url": "https://grainger.illinois.edu/news/media-mentions/25366"
             }
           ]
         }
@@ -1271,7 +1279,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "difficulty": "advanced",
       "summary": "Elliot hops from a police car's Bluetooth into the prison network and opens every cell door at once.",
-      "story": "Inside the prison, Elliot finds the Wi-Fi uses WPA2, which he calls 'borderline unhackable.' He turns to a guard's police cruiser parked outside, targets its laptop over Bluetooth, downloads his attack package over FTP and uses the laptop's cellular connection to reach the prison network. That night he opens all the cells at once so Vera's escape won't stand out, and Vera walks out with the other inmates. Vera then kills his brother, and Elliot finds Shayla dead in the brother's car trunk.",
+      "story": "Inside the prison, Elliot finds the Wi-Fi uses WPA2, which he calls 'borderline unhackable.' He turns to a guard's police cruiser parked outside, targets its laptop over Bluetooth, downloads his attack package over FTP and uses the laptop's cellular connection to reach the prison network. That night he opens all the cells at once so Vera's escape won't stand out, and Vera walks out with the other inmates. Vera then has his brother killed, and Elliot finds Shayla dead in the brother's car trunk.",
       "howItWorks": "Bluetooth connects nearby gadgets like keyboards and headphones. If a device is left 'discoverable' and its pairing is weak, an attacker nearby may trick it into trusting a fake device. That's like convincing a door that your voice is the owner's. Once on a trusted laptop, an attacker can 'pivot' through it to other networks it connects to. Prisons use industrial controllers (PLCs) to lock and unlock doors, and if those controllers are reachable, a command can flip them all at once.",
       "onScreen": [
         "Bluetooth scanning tools (hcitool, csr_sniffer)",
@@ -1314,6 +1322,14 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "Help Net Security: SCADA and PLC vulnerabilities in correctional facilities",
               "url": "https://www.helpnetsecurity.com/2011/12/28/scada-and-plc-vulnerabilities-in-correctional-facilities/"
+            },
+            {
+              "title": "InfoconDB: SCADA & PLCs in Correctional Facilities (DEF CON 19)",
+              "url": "https://infocondb.org/con/def-con/def-con-19/scada-plcs-in-correctional-facilities-the-nightmare-before-christmas"
+            },
+            {
+              "title": "Route Fifty: Feds confirm prisons vulnerable to Stuxnet-like attack",
+              "url": "https://www.route-fifty.com/cybersecurity/2011/11/feds-confirm-prisons-vulnerable-to-stuxnet-like-attack/282030/"
             }
           ]
         },
@@ -1338,14 +1354,18 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Michigan man hacks jail to free a friend",
+          "name": "Michigan man hacks jail to free an inmate",
           "date": "2017-03",
           "relation": "after",
-          "description": "About two years after the episode, Konrads Voits used phishing emails and phone calls posing as IT staff to break into Washtenaw County, Michigan's jail computer systems and tried to change records so a friend would be released early. Staff caught it, and he was later sentenced to prison himself. Real life copied the show's goal, with social engineering instead of Bluetooth.",
+          "description": "About two years after the episode, Konrads Voits used phishing emails and phone calls posing as IT staff to break into Washtenaw County, Michigan's jail computer systems and tried to change records so an inmate would be released early. Staff caught it, and he was later sentenced to prison himself. Real life copied the show's goal, with social engineering instead of Bluetooth.",
           "sources": [
             {
               "title": "US DOJ: Ann Arbor man pleads guilty in computer intrusion case",
               "url": "https://www.justice.gov/usao-edmi/pr/ann-arbor-man-pleads-guilty-computer-intrusion-case"
+            },
+            {
+              "title": "US DOJ: Ypsilanti man sentenced in computer intrusion case",
+              "url": "https://www.justice.gov/usao-edmi/pr/ypsilanti-man-sentenced-computer-intrusion-case"
             }
           ]
         }
@@ -1490,9 +1510,9 @@ window.MR_ROBOT_DATA.push({
       "realWorld": [
         {
           "name": "The Cuckoo's Egg honeypot",
-          "date": "1986-08",
+          "date": "1986",
           "relation": "before",
-          "description": "Starting in August 1986, Berkeley astronomer Clifford Stoll traced a 75-cent accounting error to an intruder, then baited him with a fake trove of secret military documents to keep him online long enough to be traced. The hacker turned out to be selling information to the KGB. It's one of the first documented honeypots.",
+          "description": "Starting in 1986, Berkeley astronomer Clifford Stoll traced a 75-cent accounting error to an intruder, then baited him with a fake trove of secret military documents to keep him online long enough to be traced. The hacker turned out to be selling information to the KGB. It's one of the first documented honeypots.",
           "sources": [
             {
               "title": "Wikipedia: Clifford Stoll",
@@ -1579,7 +1599,7 @@ window.MR_ROBOT_DATA.push({
           "name": "CryptoLocker ransomware",
           "date": "2013-09",
           "relation": "before",
-          "description": "CryptoLocker was one of the first big ransomware outbreaks. It locked files with AES and held the unlock key on criminals' servers until victims paid. The real-world 'encrypt it and control the key' playbook existed before the show.",
+          "description": "CryptoLocker was one of the first big ransomware outbreaks. It locked files with strong encryption and held the unlock key on criminals' servers until victims paid. The real-world 'encrypt it and control the key' playbook existed before the show.",
           "sources": [
             {
               "title": "Wikipedia: CryptoLocker",
@@ -1611,7 +1631,7 @@ window.MR_ROBOT_DATA.push({
           "name": "NotPetya",
           "date": "2017-06-27",
           "relation": "after",
-          "description": "NotPetya looked like ransomware but was really a 'wiper': its payment system was broken, so paying couldn't restore files. That's essentially fsociety's 'encrypt and throw away the key' made real, causing an estimated billions in damage worldwide.",
+          "description": "NotPetya looked like ransomware but was really a 'wiper': it had no working way to decrypt, so paying couldn't restore files. That's essentially fsociety's 'encrypt and throw away the key' made real, causing an estimated billions in damage worldwide.",
           "sources": [
             {
               "title": "CCDCOE: NotPetya (2017)",
@@ -1722,8 +1742,8 @@ window.MR_ROBOT_DATA.push({
               "url": "https://techcrunch.com/2015/08/19/ashley-madison-data-dumped"
             },
             {
-              "title": "Tripwire: The Ashley Madison hack, a timeline",
-              "url": "https://www.tripwire.com/state-of-security/the-ashley-madison-hack-a-timeline"
+              "title": "Fortra: How did Ashley Madison get hacked? (timeline)",
+              "url": "https://www.fortra.com/blog/timeline-ashley-madison-hack"
             },
             {
               "title": "Wikipedia: Ashley Madison data breach",

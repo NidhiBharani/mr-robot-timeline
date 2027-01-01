@@ -115,7 +115,7 @@ window.MR_ROBOT_DATA.push({
           "name": "29C3 CTF Minesweeper challenge",
           "date": "2012-12-27",
           "relation": "before",
-          "description": "The show's Minesweeper puzzle is based on a real challenge from the CTF at the 29th Chaos Communication Congress, where players attacked the game's save/load feature. Mr. Robot borrowed it almost five years later.",
+          "description": "The show's Minesweeper puzzle matches a real challenge from the CTF at the 29th Chaos Communication Congress, where players attacked the game's save/load feature. Mr. Robot borrowed it almost five years later.",
           "sources": [
             {
               "title": "CTFtime: 29c3 CTF - minesweeper task",
@@ -124,6 +124,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "CTFtime: 29c3 CTF event (Dec 27-29, 2012)",
               "url": "https://ctftime.org/event/57"
+            },
+            {
+              "title": "Habr: Mr. Robot's Minesweeper and the 29C3 CTF task (in Russian)",
+              "url": "https://habr.com/en/articles/351360"
             }
           ]
         },
@@ -177,7 +181,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 4,
-        "note": "OnStar really can slow or block stolen cars at police request, so reviewers called the attack totally plausible. It is unclear how Irving got into a protected police database, and real call centers have more checks before acting."
+        "note": "OnStar really can slow or block stolen cars at police request, so reviewers called the attack totally plausible. It is unclear how Irving got into a protected police database."
       },
       "glossary": [
         {
@@ -202,7 +206,7 @@ window.MR_ROBOT_DATA.push({
           "name": "OnStar used to end a police chase for the first time",
           "date": "2009-10-18",
           "relation": "before",
-          "description": "In October 2009 police in Visalia, California asked OnStar to remotely slow a carjacked Chevy Tahoe, and the suspect was caught. Police said it was the first time OnStar had been used to end a chase. This is the real feature Irving abuses.",
+          "description": "In October 2009 police in Visalia, California asked OnStar to remotely slow a carjacked Chevy Tahoe, and the suspect was caught. News reports called it the first time OnStar's new slowdown service had been used to end a chase. This is the real feature Irving abuses.",
           "sources": [
             {
               "title": "Phys.org: High-speed chase ends when OnStar halts stolen SUV",
@@ -215,7 +219,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Jeep Cherokee remote hack",
+          "name": "Jeep Cherokee hacked on the highway",
           "date": "2015-07-21",
           "relation": "before",
           "description": "Researchers Charlie Miller and Chris Valasek remotely took control of a Jeep on a highway through its entertainment system, which led to a 1.4 million vehicle recall. It showed that connected cars can be controlled from far away.",
@@ -286,8 +290,8 @@ window.MR_ROBOT_DATA.push({
           "description": "CNN showed Shodan turning up traffic lights, security cameras and heating systems openly reachable online, years before Mr. Robot used it on screen.",
           "sources": [
             {
-              "title": "CNN Money: Shodan, the scariest search engine on the Internet",
-              "url": "https://money.cnn.com/2013/04/08/technology/security/shodan/index.html"
+              "title": "CNN Money: Shodan, the scariest search engine on the Internet (archived)",
+              "url": "https://web.archive.org/web/20150114004518/http://money.cnn.com/2013/04/08/technology/security/shodan/index.html"
             },
             {
               "title": "Wikipedia: Shodan (website)",
@@ -383,7 +387,7 @@ window.MR_ROBOT_DATA.push({
           "name": "Google Docs phishing worm",
           "date": "2017-05-03",
           "relation": "before",
-          "description": "A fake 'Google Docs' app spread to roughly a million users in a few hours by tricking them into granting access to their Gmail. It skipped passwords entirely, showing how phishing keeps evolving.",
+          "description": "A fake 'Google Docs' app spread in a few hours to what may have been up to about a million users (Google said fewer than 0.1% of Gmail users) by tricking them into granting access to their Gmail. It skipped passwords entirely, showing how phishing keeps evolving.",
           "sources": [
             {
               "title": "SANS ISC: OAUTH phishing against Google Docs - beware!",
@@ -392,6 +396,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "PCWorld: Sneaky Gmail phishing attack fools with fake Google Docs app",
               "url": "https://www.pcworld.com/article/3194366/sneaky-gmail-phishing-attack-fools-with-fake-google-docs-app.html"
+            },
+            {
+              "title": "The Next Web: Massive Google Docs phishing attack",
+              "url": "https://thenextweb.com/news/massive-google-docs-phishing-attack-currently-sweeping-internet"
             }
           ]
         },
@@ -482,7 +490,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "ASUS 'ShadowHammer' signed malicious updates",
+          "name": "ASUS ShadowHammer supply-chain attack",
           "date": "2019-03-25",
           "relation": "after",
           "description": "About 17 months after the episode, it came out that attackers had pushed backdoored ASUS updates signed with ASUS's own certificates. The show's 'steal the signing power, then push poisoned updates' plot happened for real.",
@@ -682,6 +690,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "TechCrunch: New Leaks Detail How The NSA's TAO And ANT Units Spy On Devices",
               "url": "https://techcrunch.com/2013/12/29/nsa-leaks-spiegel-tao-ant-units"
+            },
+            {
+              "title": "Wikipedia: ANT catalog",
+              "url": "https://en.wikipedia.org/wiki/ANT_catalog"
             }
           ]
         },
@@ -793,8 +805,8 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Verizon femtocell hacked to spy on phones",
-          "date": "2013-07",
+          "name": "Verizon femtocell hacked by researchers",
+          "date": "2013-07-15",
           "relation": "before",
           "description": "iSEC Partners researchers turned a Verizon femtocell into a spy station that captured nearby phones' calls and texts, then presented it at Black Hat. The real basis for fsociety's femtocell attack.",
           "sources": [
@@ -865,7 +877,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Equifax breach via unpatched Apache Struts",
+          "name": "Equifax breach",
           "date": "2017-09-07",
           "relation": "before",
           "description": "Equifax disclosed that it had been breached through a different Apache Struts flaw (CVE-2017-5638) that it hadn't patched for months, exposing data on about 147 million people. The breach was disclosed about eight weeks before this episode, and the show chose the same software.",
@@ -893,6 +905,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "Tenable: CVE-2013-2251",
               "url": "https://www.tenable.com/cve/CVE-2013-2251"
+            },
+            {
+              "title": "NVD: CVE-2013-2251",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2013-2251"
             }
           ]
         }
@@ -1049,7 +1065,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "NotPetya spreads using Mimikatz-style credential theft",
+          "name": "NotPetya",
           "date": "2017-06-27",
           "relation": "before",
           "description": "NotPetya combined the leaked EternalBlue exploit with Mimikatz-style password theft to jump from machine to machine, the same kind of lateral movement Elliot spots in E Corp's logs.",
@@ -1061,6 +1077,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "MITRE ATT&CK: Pass the Ticket (T1550.003)",
               "url": "https://attack.mitre.org/techniques/T1550/003/"
+            },
+            {
+              "title": "Wikipedia: Petya (malware family)",
+              "url": "https://en.wikipedia.org/wiki/Petya_(malware_family)"
             }
           ]
         },
@@ -1071,8 +1091,8 @@ window.MR_ROBOT_DATA.push({
           "description": "Over five years after this episode, Microsoft disclosed that China-linked hackers had obtained one of its signing keys and used it to forge access to government email accounts. A stolen signing key became a real master key, just like the Dark Army's prize.",
           "sources": [
             {
-              "title": "Microsoft MSRC: Results of investigations into Storm-0558 key acquisition",
-              "url": "https://msrc.microsoft.com/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition/"
+              "title": "Microsoft: Results of major technical investigations for Storm-0558 key acquisition",
+              "url": "https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition"
             },
             {
               "title": "TechTarget: How Storm-0558 hackers stole an MSA key from Microsoft",
@@ -1166,7 +1186,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "ASUS ShadowHammer",
+          "name": "ASUS ShadowHammer supply-chain attack",
           "date": "2019-03-25",
           "relation": "after",
           "description": "Malicious ASUS updates passed signature checks because they were signed with ASUS's own certificates. Like Elliot's GPG check passing on the Dark Army's firmware, a valid signature doesn't mean safe if the key is compromised.",
@@ -1211,7 +1231,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 2,
-        "note": "Overcharged lead-acid batteries really do produce hydrogen, and hackers have physically damaged equipment before. But hardware safety cutoffs, ventilation and fire codes make building-leveling blasts at 71 sites at once extremely unlikely. Technical reviewers called the batteries' explosive power overstated."
+        "note": "Overcharged lead-acid batteries really do produce hydrogen, and hackers have physically damaged equipment before. But hardware safety cutoffs, ventilation and fire codes make building-leveling blasts at 71 sites at once extremely unlikely. GeekWire's technical reviewer called the batteries' explosive power overstated."
       },
       "glossary": [
         {
@@ -1241,11 +1261,15 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "Redmond Magazine: US Video Shows Simulated Hacker Attack",
               "url": "https://redmondmag.com/articles/2007/09/27/us-video-shows-simulated-hacker-attack.aspx"
+            },
+            {
+              "title": "Wikipedia: Aurora Generator Test",
+              "url": "https://en.wikipedia.org/wiki/Aurora_Generator_Test"
             }
           ]
         },
         {
-          "name": "German steel mill blast furnace attack",
+          "name": "German steel mill cyberattack",
           "date": "2014-12",
           "relation": "before",
           "description": "Germany's BSI reported that hackers got into a steel mill's control systems through spear-phishing, and a blast furnace couldn't be shut down properly, causing 'massive damage.' One of the few confirmed cases of hacking causing physical destruction.",
@@ -1261,7 +1285,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "TRITON / TRISIS malware disclosed",
+          "name": "Triton malware disclosed",
           "date": "2017-12-14",
           "relation": "concurrent",
           "description": "About a month after this episode, FireEye revealed TRITON, malware that targeted the safety systems of an industrial plant, the systems meant to prevent explosions. Real attackers were going after the last line of physical safety, just as the show imagined.",
@@ -1388,6 +1412,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "SecurityWeek: Oracle WebLogic Server Flaw Exploited to Deliver Crypto Miners",
               "url": "https://www.securityweek.com/oracle-weblogic-server-flaw-exploited-deliver-crypto-miners/"
+            },
+            {
+              "title": "SANS ISC: Campaign uses WebLogic exploit to deploy a Monero miner",
+              "url": "https://isc.sans.edu/diary/23191"
             }
           ]
         }
@@ -1418,7 +1446,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "difficulty": "beginner",
       "summary": "In despair, Elliot wipes and physically destroys his computer, but an email from the late Trenton reveals hidden keyloggers that might undo the Five/Nine hack.",
-      "story": "Elliot burns his files on Trenton and Mobley to CDs labeled as music albums, runs shred, drills his hard drive, snaps his RAM and pulls chips from the motherboard while planning to end his life. Trenton's younger brother Mohammad 'social engineers' Elliot into taking him to the movies by pretending to be locked out, and it saves Elliot's life. Afterward Elliot logs into ProtonMail and finds an email from Trenton. It says Romero had planted hardware keyloggers on fsociety's arcade computers, which might have recorded what was needed to undo the encryption.",
+      "story": "Elliot burns his files on Trenton and Mobley to CDs labeled as music albums, runs shred, drills his hard drive, snaps his RAM and pulls chips from the motherboard while planning to end his life. Trenton's younger brother Mohammed 'social engineers' Elliot into taking him to the movies by pretending to be locked out, and it saves Elliot's life. Afterward Elliot logs into ProtonMail and finds an email from Trenton. It says Romero had planted hardware keyloggers on fsociety's arcade computers, which might have recorded what was needed to undo the encryption.",
       "howItWorks": "Deleting a file normally just removes its label, like tearing the index card out of a library catalog while the book stays on the shelf. Tools like shred overwrite the actual data so it can't be recovered. Drilling the drive makes sure. Memory chips can briefly hold data even after power is cut (the 'cold boot' effect), so snapping them is extra caution. A hardware keylogger is a tiny device between keyboard and computer that records every key pressed, including passwords and secret keys.",
       "onScreen": [
         "CDs labeled 'Bruce Springsteen Magic' and 'DJ Mobley'",
@@ -1557,7 +1585,7 @@ window.MR_ROBOT_DATA.push({
       "realWorld": [
         {
           "name": "Tastic RFID Thief unveiled at Black Hat",
-          "date": "2013-08",
+          "date": "2013-08-01",
           "relation": "before",
           "description": "Bishop Fox's Fran Brown showed a weaponized badge reader that could steal 125 kHz badge data from up to about 3 feet away, hidden in a bag. The same device Darlene uses.",
           "sources": [
@@ -1642,7 +1670,7 @@ window.MR_ROBOT_DATA.push({
           "name": "Evince comic-book command-injection flaw (CVE-2017-1000083)",
           "date": "2017-07-13",
           "relation": "before",
-          "description": "About five months before the episode, a real bug was disclosed in Evince, the very reader Elliot fuzzes: a crafted comic-book file could run commands when opened. The show picked a reader with a recent real-world flaw.",
+          "description": "About five months before the episode, a real bug was disclosed in Evince, the very reader Elliot fuzzes: a crafted comic-book file could run commands when opened. So the reader the show targets had recently had a real flaw.",
           "sources": [
             {
               "title": "Red Hat: CVE-2017-1000083",
@@ -1661,8 +1689,8 @@ window.MR_ROBOT_DATA.push({
           "description": "In 2022 researchers found 'Symbiote', Linux malware that hides by loading into every process through LD_PRELOAD, the same trick as the Dark Army implant Elliot uncovers. The show depicted the technique years earlier.",
           "sources": [
             {
-              "title": "BlackBerry: Symbiote, a new, nearly-impossible-to-detect Linux threat",
-              "url": "https://blogs.blackberry.com/en/2022/06/symbiote-a-new-nearly-impossible-to-detect-linux-threat"
+              "title": "BlackBerry: Symbiote, a nearly impossible to detect Linux threat (archived)",
+              "url": "https://web.archive.org/web/20231209032015/https://blogs.blackberry.com/en/2022/06/symbiote-a-new-nearly-impossible-to-detect-linux-threat"
             },
             {
               "title": "The Register: Symbiote Linux malware",
@@ -1804,7 +1832,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 4,
-        "note": "The steganography tools are real and used correctly, and the recovered Python code is accurate and working. The coincidence of the keys being one CD away is drama, and there's a small mismatch between the code's prompt ('File:') and what appears on screen ('Input filename:')."
+        "note": "The steganography tools are real and used correctly, and the recovered Python code looks accurate and workable. The coincidence of the keys being one CD away is drama, and there's a small mismatch between the code's prompt ('File:') and what appears on screen ('Input filename:')."
       },
       "glossary": [
         {
@@ -1826,8 +1854,8 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Russian 'Illegals' spy ring used steganography",
-          "date": "2010-06-28",
+          "name": "Russian 'Illegals' spy ring caught",
+          "date": "2010-06-27",
           "relation": "before",
           "description": "When the FBI broke up a Russian sleeper-agent ring, it said the spies had hidden messages inside ordinary images posted on public websites. Real spies did what Mr. Robot did with his photo.",
           "sources": [

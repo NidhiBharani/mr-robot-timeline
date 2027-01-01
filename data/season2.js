@@ -125,7 +125,7 @@ window.MR_ROBOT_DATA.push({
           "name": "Shamoon wiper attack on Saudi Aramco",
           "date": "2012-08-15",
           "relation": "before",
-          "description": "Nearly four years before the episode, attackers wiped data on roughly 30,000 workstations at the world's biggest oil company in a single coordinated strike, a real-world taste of a 'flip the switch' attack on a corporate giant's data.",
+          "description": "Nearly four years before the episode, attackers wiped data on roughly 30,000 workstations at one of the world's largest oil companies in a single coordinated strike, a real-world taste of a 'flip the switch' attack on a corporate giant's data.",
           "sources": [
             {
               "title": "Wikipedia: Shamoon",
@@ -188,7 +188,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 3,
-        "note": "Reviewers called the idea plausible because IoT devices often have default passwords and bugs, but the exact method is never shown, and an all-in-one luxury smart home like Susan's would be unusually expensive and connected."
+        "note": "Reviewers called the idea plausible because IoT devices often have default passwords and bugs, but the exact method is never shown, and an all-in-one luxury smart home like Susan's would be unusually connected."
       },
       "glossary": [
         {
@@ -209,7 +209,7 @@ window.MR_ROBOT_DATA.push({
           "name": "Mirai botnet takes down Dyn",
           "date": "2016-10-21",
           "relation": "after",
-          "description": "About three months AFTER this episode, hundreds of thousands of hijacked cameras and DVRs, taken over with default passwords, were used to knock major sites like Twitter and Spotify offline. The show's warning about insecure smart gadgets came true at internet scale.",
+          "description": "About three months AFTER this episode, a botnet of hijacked cameras, DVRs and other devices, many taken over with default passwords, was used to knock major sites like Twitter and Spotify offline. The show's warning about insecure smart gadgets came true at internet scale.",
           "sources": [
             {
               "title": "KrebsOnSecurity: Hacked Cameras, DVRs Powered Today's Massive Internet Outage",
@@ -366,7 +366,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Colonial Pipeline pays, FBI claws back",
+          "name": "Colonial Pipeline ransomware attack",
           "date": "2021-05-07",
           "relation": "after",
           "description": "Almost five years AFTER the episode, Colonial Pipeline paid 75 bitcoin (about $4.4 million) to ransomware criminals; a month later the FBI traced and seized most of it, proving that following the money really is the attacker's weak spot.",
@@ -450,7 +450,7 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Ross Ulbricht's open laptop",
+          "name": "Silk Road shut down, founder arrested",
           "date": "2013-10-01",
           "relation": "before",
           "description": "FBI agents arrested Silk Road's founder in a San Francisco library, staging a distraction so they could grab his laptop while it was open and unlocked, before he could shut it or encrypt anything. It is the classic example of why investigators race to capture a running machine.",
@@ -544,7 +544,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "difficulty": "intermediate",
       "summary": "Darlene brags that she hacked the proxy behind her boyfriend Cisco's phone carrier so his food-delivery app orders credit her referral link.",
-      "story": "In a small character moment, Darlene explains a petty hack: 'I hacked Postmate's proxy that supports the APN for my boyfriend's cell carrier,' so delivery-app requests get rewritten to use her affiliate link and she collects the credit. Elsewhere in the episode, Elliot chats with Darlene over IRC and sends Ray step-by-step notes for moving his website to a new server, and the name 'Operation Berenstain' comes up for the first time.",
+      "story": "In a small character moment, Darlene explains a petty hack: 'I hacked Postmate's proxy that supports the APN for my boyfriend's cell carrier,' so delivery-app requests get rewritten to use her affiliate link and she collects the credit. Elsewhere in the episode, Elliot chats with Darlene over IRC and works from Ray's step-by-step notes for moving his website to a new server, and the name 'Operation Berenstain' comes up for the first time.",
       "howItWorks": "A proxy is a middleman that your internet traffic passes through, like a mail room that handles your letters before they go out. If someone controls that middleman, they can read or quietly change what passes through: this is called a man-in-the-middle attack. Darlene simply swaps one referral ID for another in the web addresses going by. The same trick can be used for much worse, like injecting ads or stealing logins on unencrypted connections.",
       "onScreen": [
         "Darlene describing a proxy / APN rewrite",
@@ -675,6 +675,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "MIT Technology Review: Apple vows to fight the feds",
               "url": "https://www.technologyreview.com/2016/02/17/246676/apple-vows-to-fight-the-feds-in-the-battle-over-encryption/"
+            },
+            {
+              "title": "NPR: FBI explains why it won't disclose how it unlocked iPhone",
+              "url": "https://www.npr.org/sections/alltechconsidered/2016/04/27/475925946/fbi-explains-why-it-wont-disclose-how-it-unlocked-iphone"
             }
           ]
         }
@@ -713,7 +717,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 4,
-        "note": "Reviewers said the setup is grounded in reality and clearly modeled on Silk Road. They noted the show skipped the hardest part of running such a market: securing the Bitcoin wallets."
+        "note": "Reviewers said the setup is grounded in reality and clearly modeled on Silk Road. GeekWire's review of the previous episode noted that the site-migration instructions skipped the hard part: setting up secure Bitcoin wallets."
       },
       "glossary": [
         {
@@ -755,6 +759,10 @@ window.MR_ROBOT_DATA.push({
             {
               "title": "NPR: Justice Department Announces 'Largest Darknet Takedown In History'",
               "url": "https://www.npr.org/sections/thetwo-way/2017/07/20/538309613/justice-department-announces-largest-darknet-takedown-in-history"
+            },
+            {
+              "title": "Malwarebytes: Hansa Market on dark web seized by Dutch police",
+              "url": "https://www.malwarebytes.com/blog/security-world/2017/07/hansa-market-dark-web-controlled-dutch-police/"
             }
           ]
         }
@@ -768,6 +776,10 @@ window.MR_ROBOT_DATA.push({
         {
           "title": "Wikipedia: List of Mr. Robot episodes",
           "url": "https://en.wikipedia.org/wiki/List_of_Mr._Robot_episodes"
+        },
+        {
+          "title": "GeekWire: Mr. Robot Rewind, checking vulnerabilities in episode 4",
+          "url": "https://www.geekwire.com/2016/mr-robot-rewind-checking-vulnerabilities-episode-4/"
         }
       ]
     },
@@ -829,8 +841,8 @@ window.MR_ROBOT_DATA.push({
           "description": "A few months before the episode, researchers dropped 297 USB sticks on a university campus; people plugged in and opened files on about 48% of them. Physical USB attacks really do work.",
           "sources": [
             {
-              "title": "Elie Bursztein: 48 percent of people do plug in USB drives found in parking lots",
-              "url": "https://elie.net/blog/security/concerns-about-usb-security-are-real-48-percent-of-people-do-plug-in-usb-drives-found-in-parking-lots"
+              "title": "University of Illinois: IT security, strange flash drives",
+              "url": "https://grainger.illinois.edu/news/media-mentions/25366"
             }
           ]
         },
@@ -885,7 +897,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 3,
-        "note": "Reviewers said the idea is plausible but the show skips the hard, slow part: finding a way into the surveillance system, which would take far longer than shown. They also flagged that Ray's site was bound to localhost (normal behind Tor), which clashes with the show later implying the site was reachable without Tor."
+        "note": "Reviewers said the idea is plausible but the show skips the hard, slow part: finding a way into the surveillance system, which would take far longer than shown. They also flagged that Ray's site was bound to localhost, which clashes with the show later implying the site was reachable without Tor."
       },
       "glossary": [
         {
@@ -903,8 +915,8 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "Target breach via HVAC vendor",
-          "date": "2013-11-27",
+          "name": "Target breach through an HVAC vendor",
+          "date": "2013-11-15",
           "relation": "before",
           "description": "Attackers got into retailer Target's network using credentials stolen from a heating-and-cooling contractor, then moved laterally to the payment systems and stole about 40 million cards: the real-world poster child for 'get in small, move inside'.",
           "sources": [
@@ -966,7 +978,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 4,
-        "note": "Reviewers confirmed the exploit is real and publicly available, and the show fittingly gave Mobley a Nexus, the phone the public exploit targeted. The attacker's screen was partly mocked up."
+        "note": "Reviewers confirmed the exploit is real and publicly available, and the show fittingly gave Mobley a Nexus, the phone the public exploit targeted."
       },
       "glossary": [
         {
@@ -1232,7 +1244,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realWorld": [
         {
-          "name": "NotPetya spreads with Mimikatz",
+          "name": "NotPetya",
           "date": "2017-06-27",
           "relation": "after",
           "description": "About ten months AFTER the episode, the NotPetya malware used a modified Mimikatz to grab Windows passwords from memory and jump across corporate networks worldwide, the same tool Angela uses, at global scale.",
@@ -1324,10 +1336,10 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Pegasus spyware targets an activist's iPhone",
-          "date": "2016-08-25",
+          "name": "Pegasus spyware exposed ('Million Dollar Dissident')",
+          "date": "2016-08-24",
           "relation": "concurrent",
-          "description": "Less than a week before the episode aired, researchers revealed that commercial spyware called Pegasus used three unknown iPhone flaws ('Trident'), triggered by a text-message link, to try to take over an activist's phone, including its microphone. Apple rushed out a patch.",
+          "description": "A week before the episode aired, researchers revealed that commercial spyware called Pegasus used three unknown iPhone flaws ('Trident'), triggered by a text-message link, to try to take over an activist's phone, including its microphone. Apple rushed out a patch.",
           "sources": [
             {
               "title": "Wikipedia: Pegasus (spyware)",
@@ -1370,7 +1382,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "difficulty": "beginner",
       "summary": "To find Tyrell, Elliot fakes an emergency police request so phone carriers hand over a mystery caller's location.",
-      "story": "Joanna Wellick asks Elliot to find Tyrell, and Elliot agrees to trace the blocked-number calls she has been getting. He builds a Pringles-can Wi-Fi antenna to borrow a stranger's internet, looks up the NYPD's emergency phone-record request paperwork, and sends a spoofed fax that appears to come from the police. The trace leads to a residence, though Mr. Robot doubts Tyrell is there.",
+      "story": "Joanna Wellick asks Elliot to find Tyrell, and Elliot agrees to trace the blocked-number calls she has been getting. He builds a Pringles-can Wi-Fi antenna to borrow a stranger's internet, looks up the NYPD's emergency phone-record request paperwork, and sends a spoofed fax that appears to come from the police. The trace leads to a residence, though Mr. Sutherland doubts Tyrell is there.",
       "howItWorks": "Normally police need a warrant to get phone records, but in emergencies (someone could be hurt right now) carriers will hand data over quickly. Elliot exploits that shortcut by pretending to be the police, like calling a bank and claiming to be the account holder's lawyer. He fakes the fax's 'from' details and sends it over an internet phone line so it can't easily be traced to him. The tech is simple; the real hack is abusing trust in a uniform.",
       "onScreen": [
         "Pringles 'cantenna' with a USB Wi-Fi adapter",
@@ -1508,8 +1520,8 @@ window.MR_ROBOT_DATA.push({
         "Cryptography"
       ],
       "difficulty": "beginner",
-      "summary": "Elliot finds a flyer full of numbers in Mr. Robot's mail and decodes a simple substitution cipher that leads to a phone number and a meeting place.",
-      "story": "In a dreamlike sequence, Elliot comes across a barbecue flyer covered in coded numbers. He works out that it is a simple letter-swapping cipher, decodes it step by step, and follows the puzzle trail to a phone number that gives him a meeting location. By the end of the episode he watches Tyrell get into his cab.",
+      "summary": "Elliot watches Mr. Robot pull a flyer full of numbers from the mail and decode a simple substitution cipher that leads to a phone number and a meeting place.",
+      "story": "In a lucid-dream sequence, Elliot secretly watches Mr. Robot find a barbecue flyer covered in coded numbers. Mr. Robot works out that it is a simple substitution cipher, decodes it step by step, and follows the puzzle trail to a phone number that gives him a meeting location. By the end of the episode he watches Tyrell get into his cab.",
       "howItWorks": "A substitution cipher swaps each letter for another symbol, like a secret decoder ring from a cereal box. A clue is the number of different symbols: if there are no more than 26, each probably stands for one letter. A Caesar (shift) cipher, such as ROT13, just slides the alphabet along a fixed number of places, so trying all 25 possible shifts cracks it in seconds. That is why these ciphers are puzzles, not real security: modern encryption like AES relies on keys far too big to guess.",
       "onScreen": [
         "Number-coded BBQ flyer",
@@ -1518,7 +1530,7 @@ window.MR_ROBOT_DATA.push({
       ],
       "realism": {
         "score": 4,
-        "note": "Reviewers said the solving steps are realistic and mirror real hacker-conference puzzles; the lesson is that such codes are 'security through obscurity', not real encryption."
+        "note": "Reviewers said the solving steps are realistic and mirror real hacker-conference puzzles; the lesson is that such codes are 'security by obscurity', not real encryption."
       },
       "glossary": [
         {
@@ -1543,7 +1555,7 @@ window.MR_ROBOT_DATA.push({
           "name": "DEF CON 22 badge challenge by 1o57",
           "date": "2014-08",
           "relation": "before",
-          "description": "Two years before the episode, the famous puzzle-maker 1o57's badge challenge at the DEF CON 22 hacker conference had players chain together classic ciphers and clues, much like Elliot's step-by-step flyer hunt.",
+          "description": "Two years before the episode, the famous puzzle-maker 1o57's badge challenge at the DEF CON 22 hacker conference had players chain together classic ciphers and clues, much like the show's step-by-step flyer puzzle.",
           "sources": [
             {
               "title": "GeekWire: Mr. Robot Rewind, code-cracking episode 11",
@@ -1631,8 +1643,8 @@ window.MR_ROBOT_DATA.push({
           ]
         },
         {
-          "name": "Triton malware targets plant safety systems",
-          "date": "2017-12",
+          "name": "Triton malware disclosed",
+          "date": "2017-12-14",
           "relation": "after",
           "description": "About 15 months AFTER the finale, investigators revealed Triton, malware built to disable the safety systems at a Saudi petrochemical plant: a real attempt to switch off the safeguards that prevent explosions, the core idea of Stage 2.",
           "sources": [
