@@ -102,8 +102,9 @@ tiny labels.
   "showing N of M".
 - **Deep dive** is its own route (`#/event/<id>`), so it deep-links, back works, and it
   has the full width on mobile. Prev/next walk the story order across seasons.
-- Mobile (< 720px): nav becomes a scrollable row, the rail moves to the left edge,
-  the prompt dock stays docked and uses a 16px font so iOS doesn't zoom.
+- Mobile (< 720px): all four nav items stay on screen (short labels, no brackets), the rail moves to the left edge,
+  the prompt dock stays docked, and inputs use a 16px font so iOS doesn't zoom.
+  Main controls are at least 44px tall, and the first tap on a Reality chart point previews it, the second opens it.
 
 ## 6. Visualizations (dataviz skill applied)
 
@@ -133,7 +134,8 @@ a **one-axis date strip** (a dot plot on time). One axis only, no dual axes.
 - Below it, the chronological **log** (table view): year headers, `[EP]` and `[IRL]` rows
   interleaved by date, each linking to the event deep dive.
 - Filters (type / relation / search) scope both the chart and the log, so the numbers agree.
-- Real-world events shared by several show events are merged into one row with multiple links.
+- Real-world events shared by several show events are merged into one row with multiple links
+  (give them the same name and date in the data). The relation filter matches any linked episode.
 
 ## 7. Motion
 

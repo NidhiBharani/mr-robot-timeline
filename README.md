@@ -49,7 +49,6 @@ js/app.js           state, settings, hash router, boot sequence, init
 data/season{1-4}.js season data (written separately; see the contract below)
 data/sample.js      dev sample, loaded ONLY if no season file registered data
 DESIGN.md           design decisions (palette, type, layout, dataviz rules)
-.screens/           Playwright screenshots from self-review (local only, not in git)
 ```
 
 ## Data contract

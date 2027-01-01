@@ -268,7 +268,7 @@
     // Reality: relation-shaped markers
     items.forEach(function (it) {
       var cy = RY0 + it.lane * LANE;
-      var rel = it.r.links[0].relation;
+      var rel = opts.linkOf(it.r).relation;
       svg.appendChild(relShape(rel, it.x, cy, 5, it.r.approx));
       hover.push({ kind: "real", x: it.x, y: cy, r: it.r });
     });
@@ -302,7 +302,7 @@
           { text: MR.plural(it.ep.events.length, "attack") + " logged", cls: "tip-muted" }
         ];
       }
-      var l = it.r.links[0];
+      var l = opts.linkOf(it.r);
       return [
         { strong: MR.fmtDate(it.r.pd) + (it.r.approx ? " (approx.)" : ""), text: "" },
         { text: it.r.name },
@@ -318,9 +318,19 @@
       hitLayer.style.cursor = "pointer";
       MR.showTip(ring, rowsFor(it));
     });
+    // Touch has no hover, so the first tap previews a point and a second tap opens it.
+    var touch = false, armed = null;
+    hitLayer.addEventListener("pointerdown", function (evt) { touch = evt.pointerType !== "mouse"; });
     hitLayer.addEventListener("pointerleave", function () { current = null; ring.setAttribute("cx", -50); MR.hideTip(ring); });
     hitLayer.addEventListener("click", function (evt) {
       var it = nearest(evt);
+      if (touch && it !== armed) {
+        armed = it;
+        if (!it) return;
+        ring.setAttribute("cx", it.x); ring.setAttribute("cy", it.y);
+        MR.showTip(ring, rowsFor(it).concat([{ text: "tap again to open", cls: "tip-muted" }]));
+        return;
+      }
       if (it && opts.onPick) opts.onPick(it);
     });
     return svg;

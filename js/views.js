@@ -422,7 +422,7 @@
     };
     if (!RANGES[rs.range]) rs.range = "decade";
 
-    var chartBox = h("div", { class: "chart-wrap scroll-x" });
+    var chartBox = h("div", { class: "chart-wrap scroll-x", tabindex: "0", role: "region", "aria-label": "Chart of episodes and real events, scrolls sideways on small screens" });
     var logBox = h("div", { class: "log" });
     var status = h("p", { class: "result-count", "aria-live": "polite" });
 
@@ -439,7 +439,10 @@
         return b;
       }));
     var counts = { before: 0, concurrent: 0, after: 0 };
-    model.realWorld.forEach(function (r) { counts[r.links[0].relation]++; });
+    // An incident can be "after" one episode and "before" a later one: count it under each.
+    model.realWorld.forEach(function (r) {
+      MR.RELS.forEach(function (k) { if (r.links.some(function (l) { return l.relation === k; })) counts[k]++; });
+    });
     var relChips = h("div", { class: "chips", role: "group", "aria-label": "Relation to the episode" },
       MR.RELS.map(function (k) {
         var b = h("button", { type: "button", class: "chip", "aria-pressed": String(rs.rels.indexOf(k) >= 0), dataset: { k: k } },
@@ -465,17 +468,23 @@
       h("div", { class: "filter-line" }, relChips),
       h("div", { class: "filter-line" }, h("span", { class: "prompt-label", "aria-hidden": "true", text: "$ grep " }), search, status)));
     root.appendChild(MR.relLegend());
+    root.appendChild(h("p", { class: "swipe-hint small muted-2", "aria-hidden": "true", text: "← swipe the chart · tap a point →" }));
     root.appendChild(chartBox);
     root.appendChild(h("h2", { class: "sec-title log-title" }, h("span", { class: "hash", "aria-hidden": "true", text: "## " }), "Chronological log"));
     root.appendChild(h("p", { class: "small muted-2 prose", text: "The chart above as a list. Expand any real-world event for the full story and sources." }));
     root.appendChild(logBox);
 
+    /** First linked episode that passes the relation filter; it drives the marker, gap and text. */
+    function mainLink(r) {
+      return r.links.filter(function (l) { return rs.rels.indexOf(l.relation) >= 0; })[0];
+    }
+
     function draw() {
       var R = RANGES[rs.range];
       var q = rs.q;
       var real = rs.type === "ep" ? [] : model.realWorld.filter(function (r) {
-        if (rs.rels.indexOf(r.links[0].relation) < 0) return false;
-        if (q && (r.name + " " + r.description + " " + r.links.map(function (l) { return l.event.title; }).join(" ")).toLowerCase().indexOf(q) < 0) return false;
+        if (!mainLink(r)) return false;
+        if (q && (r.name + " " + r.links.map(function (l) { return l.event.title + " " + l.description; }).join(" ")).toLowerCase().indexOf(q) < 0) return false;
         return !r.pd || (r.pd.t >= R.t0 && r.pd.t <= R.t1);
       });
       var eps = rs.type === "irl" ? [] : allEps.filter(function (e) {
@@ -485,12 +494,15 @@
 
       MR.clear(chartBox);
       chartBox.appendChild(MR.realityChart({
-        episodes: eps, real: real, seasons: model.seasons, t0: R.t0, t1: R.t1,
+        episodes: eps, real: real, linkOf: mainLink, seasons: model.seasons, t0: R.t0, t1: R.t1,
         onPick: function (it) {
           if (it.kind === "ep") MR.go("#/s" + it.ep.season + "/e" + it.ep.number);
-          else MR.go("#/event/" + it.r.links[0].event.id);
+          else MR.go("#/event/" + mainLink(it.r).event.id);
         }
       }));
+      // On phones the chart is wider than the screen: bring the first search hit into view.
+      var hit = q && chartBox.querySelector(".mk");
+      if (hit) chartBox.scrollLeft += hit.getBoundingClientRect().left - chartBox.getBoundingClientRect().left - chartBox.clientWidth / 2;
       status.textContent = MR.plural(eps.length, "episode") + " · " + MR.plural(real.length, "real-world event");
 
       // Log: interleave by date, group by year
@@ -521,7 +533,7 @@
           h("span", { class: "muted", text: " · " + MR.plural(ep.events.length, "attack") })));
     }
     function logReal(r) {
-      var l0 = r.links[0];
+      var l0 = mainLink(r), more = r.links.length - 1;
       return h("li", { class: "log-row log-irl" },
         h("span", { class: "log-date", text: r.pd ? MR.isoDate(r.pd) : "????" }),
         h("span", { class: "log-kind kind-irl", text: "[IRL]" }),
@@ -529,9 +541,9 @@
           h("summary", null,
             h("span", { class: "rel-glyph rel-" + l0.relation, "aria-hidden": "true", text: MR.REL[l0.relation].glyph }), " ",
             h("strong", { text: r.name }),
-            h("span", { class: "muted", text: " · " + MR.gapText(l0.days, r.approx) + " " + l0.event.ep.code })),
+            h("span", { class: "muted", text: " · " + MR.gapText(l0.days, r.approx) + " " + l0.event.ep.code + (more ? " · +" + more + " more" : "") })),
           h("div", { class: "log-detail" },
-            r.description ? h("p", { class: "prose small", text: r.description }) : null,
+            l0.description ? h("p", { class: "prose small", text: l0.description }) : null,
             h("p", { class: "small" }, "Linked to: ", r.links.map(function (l, i) {
               return [i ? ", " : "", h("a", { href: "#/event/" + l.event.id, text: l.event.ep.code + " " + l.event.title }),
                 h("span", { class: "muted", text: " (" + MR.REL[l.relation].short.toLowerCase() + ")" })];

@@ -24,6 +24,8 @@
     }).filter(function (s) { return s.title; });
   }
 
+  function sameUrl(a, b) { return a.replace(/\/$/, "") === b.replace(/\/$/, ""); }
+
   /** Parse an episode code like "S01E03" → {season:1, number:3}. */
   function parseCode(code) {
     var m = /^S(\d+)E(\d+)$/i.exec(str(code));
@@ -207,9 +209,9 @@
           R = rw[k] = { key: k, name: r.name, date: r.date, pd: r.pd, approx: r.approx, description: r.description, sources: [], links: [] };
         }
         r.sources.forEach(function (s) {
-          if (!R.sources.some(function (x) { return x.url === s.url && x.title === s.title; })) R.sources.push(s);
+          if (!R.sources.some(function (x) { return s.url && x.url ? sameUrl(x.url, s.url) : x.title === s.title; })) R.sources.push(s);
         });
-        R.links.push({ event: E, relation: r.relation, days: r.days });
+        R.links.push({ event: E, relation: r.relation, days: r.days, description: r.description });
       });
     });
     model.realWorld = Object.keys(rw).map(function (k) { return rw[k]; })
