@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>fsociety://timeline · Mr. Robot hacks explained for beginners</title>
+  <meta name="description" content="Every cyberattack in Mr. Robot, explained for beginners: a story-order timeline with episode markers, deep dives, and how each hack lines up with real-world events.">
+  <meta name="theme-color" content="#0a0f0b">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230a0f0b'/%3E%3Ctext x='4' y='23' font-family='monospace' font-size='18' fill='%2339ff7a'%3E%3E_%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="crt booting">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Boot sequence (skippable; shown once) -->
+  <div id="boot" class="boot" role="dialog" aria-label="Boot sequence. Press any key to skip." hidden>
+    <div class="boot-inner">
+      <pre class="boot-logo" aria-hidden="true">  __                _      _
+ / _|___  ___   ___(_) ___| |_ _   _
+| |_/ __|/ _ \ / __| |/ _ \ __| | | |
+|  _\__ \ (_) | (__| |  __/ |_| |_| |
+|_| |___/\___/ \___|_|\___|\__|\__, |
+                               |___/</pre>
+      <div class="boot-log" aria-live="polite"></div>
+      <button type="button" class="boot-skip">press any key to skip</button>
+    </div>
+  </div>
+
+  <div class="app">
+    <header class="titlebar">
+      <div class="tb-left">
+        <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+        <a href="#/" class="brand" aria-label="fsociety timeline, home">
+          <span class="brand-f" aria-hidden="true">f</span><span class="brand-rest">society</span><span class="brand-path">://timeline</span>
+        </a>
+        <span class="tb-path" aria-hidden="true">guest@fsociety:<span id="path">~</span>$</span>
+      </div>
+      <div class="tb-right" role="group" aria-label="Display settings">
+        <button type="button" id="t-spoilers" class="toggle" aria-pressed="false" title="Show story spoilers everywhere">
+          <span class="tg-box" aria-hidden="true"></span>spoilers
+        </button>
+        <button type="button" id="t-crt" class="toggle" aria-pressed="true" title="Scanlines and glow">
+          <span class="tg-box" aria-hidden="true"></span>crt
+        </button>
+        <button type="button" id="t-prose" class="toggle" aria-pressed="false" title="Use an easier-to-read font for long text">
+          <span class="tg-box" aria-hidden="true"></span>Aa
+        </button>
+      </div>
+    </header>
+
+    <nav class="mainnav" aria-label="Main">
+      <a href="#/s1" data-nav="timeline">[ timeline ]</a>
+      <a href="#/reality" data-nav="reality">[ reality vs fiction ]</a>
+      <a href="#/glossary" data-nav="glossary">[ glossary ]</a>
+      <a href="#/help" data-nav="help">[ help ]</a>
+    </nav>
+
+    <div id="banner" class="banner" role="status" hidden></div>
+
+    <main id="main" tabindex="-1">
+      <div id="view" class="view"></div>
+    </main>
+
+    <footer class="site-foot">
+      <p><span id="data-stats"></span> · fan-made, educational, not affiliated with USA Network · <a href="#/help">help</a></p>
+    </footer>
+  </div>
+
+  <!-- Command prompt dock -->
+  <section id="dock" class="dock" aria-label="Command prompt">
+    <div id="dock-out" class="dock-out" role="log" aria-live="polite" aria-label="Terminal output" hidden></div>
+    <div class="dock-bar">
+      <form id="prompt-form" class="prompt-line" autocomplete="off">
+        <label for="prompt" id="ps1" class="ps1">guest@fsociety:~$</label>
+        <input id="prompt" class="prompt" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" enterkeyhint="go" placeholder="type help (optional)" aria-describedby="prompt-hint">
+        <span id="prompt-hint" class="sr-only">Optional command line. Type help for a list of commands. Tab completes, up arrow recalls history.</span>
+      </form>
+      <div id="dock-quick" class="dock-quick" aria-label="Quick commands"></div>
+      <button type="button" id="dock-toggle" class="dock-toggle" aria-controls="dock-out" aria-expanded="false">▴ output</button>
+    </div>
+  </section>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+
+  <!-- Data: one file per season. Missing files simply don't register data. -->
+  <script src="data/season1.js"></script>
+  <script src="data/season2.js"></script>
+  <script src="data/season3.js"></script>
+  <script src="data/season4.js"></script>
+  <!-- data/sample.js is injected by app.js only if none of the above loaded -->
+
+  <script src="js/util.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/viz.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
